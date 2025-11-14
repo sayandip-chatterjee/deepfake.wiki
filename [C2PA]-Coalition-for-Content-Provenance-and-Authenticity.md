@@ -28,3 +28,23 @@ The C2PA standard revolves around three main concepts:
    * Hashing: The original content and its Manifest data are converted into a unique, fixed-length string (a hash, often using SHA2-256).
    * Digital Signatures: The Manifest, which includes the content's hash, is then cryptographically signed with a private key belonging to the creator, device, or software (like an editing application).
    * Tamper Evidence: This process creates a tamper-evident record. If even a single pixel of the content or a single character of the Manifest is changed, the cryptographic hash will no longer match the signature, immediately signaling to the verifier that the content has been altered or its history is untrustworthy.
+
+***
+
+# 🛠️ How C2PA Works (The Lifecycle)
+
+C2PA is an end-to-end system designed to protect content from the moment of creation:
+
+| Step | Action                | Description |
+|------|------------------------|-------------|
+| 1. Capture/Creation    | Initial Manifest       | A C2PA-enabled camera or software captures the content. It immediately creates the first Manifest containing assertions about the origin (device ID, time, location). |
+| 2. Editing/Modification    | New Manifest Added    | When the content is opened in an editing tool (e.g., Adobe Photoshop), the tool adds a new Manifest to the asset, detailing the edits made and signing the entire history chain. |
+| 3. Distribution    |   Binding         | The complete history (all Manifests) is embedded directly into the file (hard binding) or linked externally. The Manifest travels with the asset across platforms and social media. |
+| 4. Verification/Consumption    | Validation | A platform, news agency, or end-user uses a C2PA-compliant tool (often displayed as "Content Credentials") to read the Manifest. The tool uses the public key to cryptographically verify the chain of signatures. |
+| 5. Presentation    |  Display   | The user is shown a clear, human-readable history of the content, confirming its origin and any modifications, allowing them to make an informed trust decision. |
+
+***
+
+# 🤝 Founders and Related Initiatives
+
+
