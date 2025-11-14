@@ -57,3 +57,23 @@ Deepfake Application: Instead of swapping faces in a 2D video (which can struggl
 
 Advantage over 2D Methods: Creates view-consistent and spatially accurate deepfakes, making them much harder to detect with traditional 2D artifact analysis.
 
+## Flow-Based Generative Models
+
+These models are another class of generative networks that offer unique mathematical properties.
+
+How They Work (The "Flow"): Flow-based models use a sequence of invertible transformations to map a simple noise distribution (like Gaussian noise) to a complex data distribution (like a human face). Because the transformations are invertible, you can calculate the exact likelihood of the generated data, which is useful for stable training.
+
+Deepfake Application: They are used for high-fidelity attribute manipulation and expression transfer. For example, a model like Glow (a popular flow-based model) can be used to take the latent code of one person's face and manipulate it to apply the expression of another person, resulting in a deepfake of Person A smiling like Person B.
+
+Advantage over GANs: They are easier to train than GANs (no discriminator needed) and allow for direct, controllable manipulation of latent features, which is crucial for things like expression and emotion transfer.
+
+## Transformer-Based Models
+
+While Transformers are famous for Large Language Models (LLMs) like GPT, they are also increasingly used in video and image generation.
+
+How They Work: Transformers use an attention mechanism to weigh the importance of different parts of the input data (pixels in an image or frames in a video). In image or video generation, they model the long-range dependencies between visual elements.
+
+Deepfake Application: They are often used as a core component in complex video generation systems, where they manage the temporal consistency (how smooth the motion is between frames) or handle text-to-video generation (creating a deepfake of a person simply from a text description).
+
+Advantage: Unrivaled ability to maintain coherence and context over long sequences, which is a major weakness in many older video deepfake methods.
+
