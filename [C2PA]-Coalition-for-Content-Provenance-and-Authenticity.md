@@ -64,4 +64,6 @@ C2PA was founded in 2021 as a project of the Joint Development Foundation (under
    * Combating Misinformation/Deepfakes: It provides a mechanism to track and disclose when AI or other methods have been used to generate or manipulate content, making it harder to pass off deepfakes as genuine.
    * Creator Attribution: Ensures creators receive verifiable credit for their work, especially in a world where content is constantly being sampled and remixed.
    * Journalistic/Law Integrity: Allows news organizations and lawmakers to verifiably prove that their images and videos were captured at a specific time and location by their trusted staff, enhancing the evidentiary value of critical footage.
+   * Protects creators: It provides a way for creators to prove the authenticity of their work and helps protect against unauthorized use or manipulation. 
+   * Increases trust: It builds trust by giving users confidence in the authenticity of the content they are consuming. 
 
