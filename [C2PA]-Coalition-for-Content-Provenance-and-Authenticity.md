@@ -12,6 +12,7 @@ The C2PA standard revolves around three main concepts:
 
    * This is the verifiable, tamper-evident metadata that travels with the digital asset (image, video, audio, document, etc.).
    * It is a data structure that contains one or more Assertions—statements about the asset.
+   * When a file is created or edited by a C2PA-enabled application, it generates a crypto-graphically verifiable manifest that is embedded into the file. 
 
 2. Assertions
 
@@ -19,6 +20,8 @@ The C2PA standard revolves around three main concepts:
 
    * Creation: Who created the content, the device (camera, phone) used, and the date and location of capture.
    * Modifications: Details of every edit or change made, including the specific software (e.g., Photoshop, a generative AI model) and the actions taken (e.g., "cropped," "color corrected," "AI-generated").
+   * Immutable history: This manifest securely records the history of the content, including what software was used and how the content was modified.
+   * Transparency: Anyone can access this information to see the content's provenance, helping to distinguish between original and manipulated content. 
    * AI Use: Explicitly identifies when Generative AI was used to create or modify the asset, meeting increasing global regulatory requirements for labeling synthetic media.
 
 3. Cryptographic Binding (Security)
