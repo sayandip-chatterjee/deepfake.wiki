@@ -1,4 +1,4 @@
-Welcome to the Cybersecurity wiki!
+# Welcome to the Cybersecurity wiki!
 
 When your audience is mostly CISOs, the focus should shift from technical depth to strategic insight, emerging risks, and executive decision-making.
 They already understand core cybersecurity concepts, so the value lies in threat intelligence, resilience strategy, governance, and risk quantification.
@@ -7,7 +7,7 @@ Here are some high-impact lecture topics tailored for a CISO audience 👇
 
 ***
 
-🧠 1. Strategic Cybersecurity Leadership
+## 🧠 1. Strategic Cybersecurity Leadership
 
 “From Compliance to Resilience: Redefining Cybersecurity Strategy for 2025”
 
@@ -21,7 +21,7 @@ Here are some high-impact lecture topics tailored for a CISO audience 👇
 ***
 
 
-🕵️ 2. Threat Landscape & Intelligence
+## 🕵️ 2. Threat Landscape & Intelligence
 
 “The 2025 Threat Landscape: AI-Powered Attacks, Deepfakes, and Nation-State Operations”
 
@@ -33,7 +33,7 @@ Here are some high-impact lecture topics tailored for a CISO audience 👇
 
 ***
 
-🧩 3. Cyber Risk Quantification & Governance
+## 🧩 3. Cyber Risk Quantification & Governance
 
 “Cyber Risk in Financial Terms: Quantifying What Matters to the Board”
 
@@ -45,7 +45,7 @@ Here are some high-impact lecture topics tailored for a CISO audience 👇
 
 ***
 
-☁️ 4. Cloud, AI, and Emerging Tech Risks
+## ☁️ 4. Cloud, AI, and Emerging Tech Risks
 
 “Securing Multi-Cloud Environments at Scale: A Governance-First Approach”
 
@@ -57,7 +57,7 @@ Here are some high-impact lecture topics tailored for a CISO audience 👇
 
 ***
 
-🛡️ 5. Incident Response & Resilience
+## 🛡️ 5. Incident Response & Resilience
 
 “Cyber Crisis Management: Leading Through Chaos”
 
@@ -69,7 +69,7 @@ Here are some high-impact lecture topics tailored for a CISO audience 👇
 
 ***
 
-⚖️ 6. Regulatory, Compliance & Privacy Landscape
+## ⚖️ 6. Regulatory, Compliance & Privacy Landscape
 
 “Navigating the 2025 Regulatory Maze: DORA, NIS2, SEC, and Beyond”
 
@@ -79,7 +79,7 @@ Here are some high-impact lecture topics tailored for a CISO audience 👇
 
 ***
 
-🔒 7. Security Architecture & Transformation
+## 🔒 7. Security Architecture & Transformation
 
 “Zero Trust Reality Check: Implementation Challenges at Scale”
 
@@ -91,7 +91,7 @@ Here are some high-impact lecture topics tailored for a CISO audience 👇
 
 ***
 
-🌍 8. Human & Organizational Aspects
+## 🌍 8. Human & Organizational Aspects
 
 “CISO Burnout and Talent Retention: Leading High-Stress Teams”
 
@@ -101,7 +101,7 @@ Here are some high-impact lecture topics tailored for a CISO audience 👇
 
 ***
 
-🔭 9. Future-Facing Topics
+## 🔭 9. Future-Facing Topics
 
 “Cybersecurity in Quantum Era: Preparing for Post-Quantum Cryptography”
 
